@@ -6,3 +6,7 @@ __pycache__
 .DS_Store
 .vercel
 .env
+
+# private submission prep, kept locally
+docs/SUBMISSION.md
+docs/DEMO_SCRIPT.md
