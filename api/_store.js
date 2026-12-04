@@ -8,12 +8,24 @@ async function db() {
   sqlPromise ||= (async () => {
     const { neon } = await import('@neondatabase/serverless');
     const sql = neon(process.env.DATABASE_URL);
-    await sql`create table if not exists wp_deliveries (
+    // Two cold functions can race on the first "create table"; Postgres then
+    // reports a duplicate type. The table exists either way, so ignore that.
+    const ensure = async (q) => {
+      try {
+        await q();
+      } catch (e) {
+        if (!/already exists|duplicate key/i.test(String(e?.message))) throw e;
+      }
+    };
+    await ensure(() => sql`create table if not exists wp_deliveries (
       id serial primary key, order_id int, wire_bytes int, raw_bytes int, compressed boolean,
-      proof_bytes int, quality text, created_at timestamptz, received_at timestamptz default now(), queued_ms int)`;
-    await sql`create table if not exists wp_sync (kind text primary key, items int default 0, batches int default 0)`;
+      proof_bytes int, quality text, created_at timestamptz, received_at timestamptz default now(), queued_ms int)`);
+    await ensure(() => sql`create table if not exists wp_sync (kind text primary key, items int default 0, batches int default 0)`);
     return sql;
-  })();
+  })().catch((e) => {
+    sqlPromise = null; // never cache a failed setup; the next request retries
+    throw e;
+  });
   return sqlPromise;
 }
 

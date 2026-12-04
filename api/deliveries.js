@@ -2,7 +2,13 @@ import { methodNotAllowed, readBody, send } from './_lib.js';
 import { addDelivery, listDeliveries, storageKind } from './_store.js';
 // POST proof of delivery (optionally gzip-compressed on the device); GET recent receipts.
 export default async function handler(req, res) {
-  if (req.method === 'GET') return send(res, 200, { storage: storageKind(), ...(await listDeliveries()) });
+  if (req.method === 'GET') {
+    try {
+      return send(res, 200, { storage: storageKind(), ...(await listDeliveries()) });
+    } catch (e) {
+      return send(res, 503, { storage: storageKind(), error: `Storage unavailable: ${e.message}` });
+    }
+  }
   if (req.method !== 'POST') return methodNotAllowed(res);
   try {
     const body = await readBody(req);

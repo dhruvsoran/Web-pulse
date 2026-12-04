@@ -73,15 +73,17 @@ export function PulseProvider({ children }) {
     if (!backend) return;
     let stop = false;
     const poll = async () => {
-      try {
-        const [d, s] = await Promise.all([
-          backend.fetch(`/api/deliveries?_=${Date.now()}`).then((r) => r.json()),
-          backend.fetch(`/api/sync?_=${Date.now()}`).then((r) => r.json()),
-        ]);
-        if (!stop) setServer({ ...d, sync: s, at: Date.now() });
-      } catch {
-        if (!stop) setServer((v) => (v ? { ...v, unreachable: true } : null));
-      }
+      // each endpoint on its own, so one failing call doesn't blank the panel
+      const get = (path) => backend.fetch(`${path}?_=${Date.now()}`).then((r) => (r.ok ? r.json() : Promise.reject(r.status)));
+      const [d, s] = await Promise.allSettled([get('/api/deliveries'), get('/api/sync')]);
+      if (stop) return;
+      setServer((v) => ({
+        ...(v || {}),
+        ...(d.status === 'fulfilled' ? d.value : {}),
+        sync: s.status === 'fulfilled' ? s.value : v?.sync,
+        at: Date.now(),
+        unreachable: d.status === 'rejected' && s.status === 'rejected',
+      }));
     };
     poll();
     const id = setInterval(poll, 2500);
