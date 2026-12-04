@@ -1,0 +1,58 @@
+{
+  "name": "webpulse-degradation-15s",
+  "horizonSeconds": 15,
+  "features": [
+    "rttSlope",
+    "rttSlopeShort",
+    "rttRise",
+    "downSlope",
+    "downDrop",
+    "downDip",
+    "failRate"
+  ],
+  "mean": [
+    -0.001055,
+    0.002941,
+    -0.197708,
+    0.001665,
+    0.302296,
+    -0.423705,
+    0.067797
+  ],
+  "std": [
+    0.104131,
+    0.143676,
+    0.979267,
+    0.163344,
+    1.519527,
+    0.368691,
+    0.163907
+  ],
+  "coef": [
+    0.347191,
+    0.492185,
+    0.209813,
+    -0.480521,
+    -0.171909,
+    0.203254,
+    -0.609775
+  ],
+  "intercept": -1.203012,
+  "threshold": 0.48,
+  "metrics": {
+    "auc": 0.795,
+    "precision": 0.731,
+    "recall": 0.397,
+    "f1": 0.514,
+    "eventsCaught": 0.759,
+    "medianLeadSeconds": 9.0,
+    "meanLeadSeconds": 9.0,
+    "alarmPrecision": 0.746,
+    "falseAlarmsPerHour": 15.2,
+    "gbReferenceAuc": 0.84,
+    "trainRows": 131249,
+    "testRows": 35808,
+    "trainTraces": 550,
+    "testTraces": 150
+  }
+}

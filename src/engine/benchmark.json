@@ -1,0 +1,354 @@
+{
+ "rows": [
+  {
+   "scenario": "metro",
+   "k": "deliveries",
+   "label": "Deliveries completed",
+   "standard": 10.2,
+   "reactive": 12.4,
+   "trend": 15.6,
+   "pulse": 15.6,
+   "better": "higher"
+  },
+  {
+   "scenario": "metro",
+   "k": "waitTotal",
+   "label": "Time stuck waiting (s)",
+   "standard": 89.71999999999996,
+   "reactive": 59.76000000000001,
+   "trend": 12.490000000000034,
+   "pulse": 12.290000000000036,
+   "better": "lower"
+  },
+  {
+   "scenario": "metro",
+   "k": "p95Wait",
+   "label": "p95 wait per action (s)",
+   "standard": 24.479999999999993,
+   "reactive": 11.100000000000001,
+   "trend": 0.8000000000000114,
+   "pulse": 0.8000000000000114,
+   "better": "lower"
+  },
+  {
+   "scenario": "metro",
+   "k": "stalls",
+   "label": "Actions stalled > 2 s",
+   "standard": 3.8,
+   "reactive": 3.4,
+   "trend": 0.2,
+   "pulse": 0,
+   "better": "lower"
+  },
+  {
+   "scenario": "metro",
+   "k": "errors",
+   "label": "Error screens shown",
+   "standard": 0.2,
+   "reactive": 0,
+   "trend": 0,
+   "pulse": 0,
+   "better": "lower"
+  },
+  {
+   "scenario": "metro",
+   "k": "failedRequests",
+   "label": "Failed network requests",
+   "standard": 12.6,
+   "reactive": 6.2,
+   "trend": 4.6,
+   "pulse": 5.2,
+   "better": "lower"
+  },
+  {
+   "scenario": "metro",
+   "k": "locDeliveredPct",
+   "label": "Location updates delivered (%)",
+   "standard": 89.58333333333333,
+   "reactive": 100,
+   "trend": 100,
+   "pulse": 100,
+   "better": "higher"
+  },
+  {
+   "scenario": "metro",
+   "k": "dataMB",
+   "label": "Data used (MB)",
+   "standard": 6.864199572763343,
+   "reactive": 6.405857193266483,
+   "trend": 6.593995963459699,
+   "pulse": 5.944276760440572,
+   "better": "lower"
+  },
+  {
+   "scenario": "handoff",
+   "k": "deliveries",
+   "label": "Deliveries completed",
+   "standard": 11.4,
+   "reactive": 13.2,
+   "trend": 13.8,
+   "pulse": 13.8,
+   "better": "higher"
+  },
+  {
+   "scenario": "handoff",
+   "k": "waitTotal",
+   "label": "Time stuck waiting (s)",
+   "standard": 45.39999999999998,
+   "reactive": 24.04000000000004,
+   "trend": 11.580000000000014,
+   "pulse": 10.150000000000038,
+   "better": "lower"
+  },
+  {
+   "scenario": "handoff",
+   "k": "p95Wait",
+   "label": "p95 wait per action (s)",
+   "standard": 6.580000000000001,
+   "reactive": 1.0200000000000018,
+   "trend": 0.8200000000000081,
+   "pulse": 0.800000000000009,
+   "better": "lower"
+  },
+  {
+   "scenario": "handoff",
+   "k": "stalls",
+   "label": "Actions stalled > 2 s",
+   "standard": 3.2,
+   "reactive": 1.6,
+   "trend": 0,
+   "pulse": 0,
+   "better": "lower"
+  },
+  {
+   "scenario": "handoff",
+   "k": "errors",
+   "label": "Error screens shown",
+   "standard": 0,
+   "reactive": 0,
+   "trend": 0,
+   "pulse": 0,
+   "better": "lower"
+  },
+  {
+   "scenario": "handoff",
+   "k": "failedRequests",
+   "label": "Failed network requests",
+   "standard": 0.8,
+   "reactive": 2.2,
+   "trend": 1.6,
+   "pulse": 1.4,
+   "better": "lower"
+  },
+  {
+   "scenario": "handoff",
+   "k": "locDeliveredPct",
+   "label": "Location updates delivered (%)",
+   "standard": 99.52380952380952,
+   "reactive": 100,
+   "trend": 99.04761904761905,
+   "pulse": 99.04761904761905,
+   "better": "higher"
+  },
+  {
+   "scenario": "handoff",
+   "k": "dataMB",
+   "label": "Data used (MB)",
+   "standard": 7.376652190044223,
+   "reactive": 6.678634597400806,
+   "trend": 6.233568429994349,
+   "pulse": 5.827467484233662,
+   "better": "lower"
+  },
+  {
+   "scenario": "highway",
+   "k": "deliveries",
+   "label": "Deliveries completed",
+   "standard": 9.4,
+   "reactive": 12.2,
+   "trend": 13.2,
+   "pulse": 14,
+   "better": "higher"
+  },
+  {
+   "scenario": "highway",
+   "k": "waitTotal",
+   "label": "Time stuck waiting (s)",
+   "standard": 77.82000000000001,
+   "reactive": 38.22000000000005,
+   "trend": 25.32000000000005,
+   "pulse": 12.630000000000049,
+   "better": "lower"
+  },
+  {
+   "scenario": "highway",
+   "k": "p95Wait",
+   "label": "p95 wait per action (s)",
+   "standard": 18.059999999999995,
+   "reactive": 4.3600000000000065,
+   "trend": 3.5000000000000027,
+   "pulse": 0.9600000000000023,
+   "better": "lower"
+  },
+  {
+   "scenario": "highway",
+   "k": "stalls",
+   "label": "Actions stalled > 2 s",
+   "standard": 6.6,
+   "reactive": 2.8,
+   "trend": 1.2,
+   "pulse": 0.2,
+   "better": "lower"
+  },
+  {
+   "scenario": "highway",
+   "k": "errors",
+   "label": "Error screens shown",
+   "standard": 0.2,
+   "reactive": 0,
+   "trend": 0,
+   "pulse": 0,
+   "better": "lower"
+  },
+  {
+   "scenario": "highway",
+   "k": "failedRequests",
+   "label": "Failed network requests",
+   "standard": 3.8,
+   "reactive": 3.2,
+   "trend": 8.2,
+   "pulse": 2.6,
+   "better": "lower"
+  },
+  {
+   "scenario": "highway",
+   "k": "locDeliveredPct",
+   "label": "Location updates delivered (%)",
+   "standard": 98.6046511627907,
+   "reactive": 100,
+   "trend": 100,
+   "pulse": 100,
+   "better": "higher"
+  },
+  {
+   "scenario": "highway",
+   "k": "dataMB",
+   "label": "Data used (MB)",
+   "standard": 6.348187626001,
+   "reactive": 4.376994001672109,
+   "trend": 4.983518459244122,
+   "pulse": 4.492313683486109,
+   "better": "lower"
+  },
+  {
+   "scenario": "stadium",
+   "k": "deliveries",
+   "label": "Deliveries completed",
+   "standard": 8.2,
+   "reactive": 12.6,
+   "trend": 13.6,
+   "pulse": 13.6,
+   "better": "higher"
+  },
+  {
+   "scenario": "stadium",
+   "k": "waitTotal",
+   "label": "Time stuck waiting (s)",
+   "standard": 95.70000000000002,
+   "reactive": 40.92000000000004,
+   "trend": 24.57000000000006,
+   "pulse": 24.57000000000006,
+   "better": "lower"
+  },
+  {
+   "scenario": "stadium",
+   "k": "p95Wait",
+   "label": "p95 wait per action (s)",
+   "standard": 22.95999999999999,
+   "reactive": 7.059999999999997,
+   "trend": 1.819999999999999,
+   "pulse": 1.819999999999999,
+   "better": "lower"
+  },
+  {
+   "scenario": "stadium",
+   "k": "stalls",
+   "label": "Actions stalled > 2 s",
+   "standard": 6.6,
+   "reactive": 3.4,
+   "trend": 2.2,
+   "pulse": 2.2,
+   "better": "lower"
+  },
+  {
+   "scenario": "stadium",
+   "k": "errors",
+   "label": "Error screens shown",
+   "standard": 1.4,
+   "reactive": 0,
+   "trend": 0,
+   "pulse": 0,
+   "better": "lower"
+  },
+  {
+   "scenario": "stadium",
+   "k": "failedRequests",
+   "label": "Failed network requests",
+   "standard": 6,
+   "reactive": 3.6,
+   "trend": 9,
+   "pulse": 9,
+   "better": "lower"
+  },
+  {
+   "scenario": "stadium",
+   "k": "locDeliveredPct",
+   "label": "Location updates delivered (%)",
+   "standard": 96.81818181818183,
+   "reactive": 100,
+   "trend": 100,
+   "pulse": 100,
+   "better": "higher"
+  },
+  {
+   "scenario": "stadium",
+   "k": "dataMB",
+   "label": "Data used (MB)",
+   "standard": 5.854034103584108,
+   "reactive": 4.827620287113094,
+   "trend": 5.051953209096448,
+   "pulse": 5.051953209096448,
+   "better": "lower"
+  }
+ ],
+ "forecast": [
+  {
+   "scenario": "metro",
+   "events": 15,
+   "trendCaught": 15,
+   "fullCaught": 15,
+   "lead": 17
+  },
+  {
+   "scenario": "handoff",
+   "events": 10,
+   "trendCaught": 9,
+   "fullCaught": 10,
+   "lead": 23.8
+  },
+  {
+   "scenario": "highway",
+   "events": 15,
+   "trendCaught": 10,
+   "fullCaught": 15,
+   "lead": 21.666666666666668
+  },
+  {
+   "scenario": "stadium",
+   "events": 10,
+   "trendCaught": 10,
+   "fullCaught": 10,
+   "lead": 11.7
+  }
+ ]
+}
