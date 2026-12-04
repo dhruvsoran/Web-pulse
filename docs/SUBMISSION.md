@@ -48,6 +48,6 @@ Sense (probes, speed tests, GPS) → Features → Trend forecast + Route Memory 
 - AI coding assistance was used during development. I can explain every module.
 
 ## Links
-- GitHub: <add your repo URL>
+- GitHub: https://github.com/dhruvsoran/Web-pulse
 - Live demo: <add your Vercel URL>
 - Demo video: <add your video URL>

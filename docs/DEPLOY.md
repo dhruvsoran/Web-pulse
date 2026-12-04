@@ -6,7 +6,7 @@
 cd webpulse
 git init && git add . && git commit -m "WebPulse for SNH'26"
 git branch -M main
-git remote add origin https://github.com/<you>/webpulse.git
+git remote add origin https://github.com/dhruvsoran/Web-pulse.git
 git push -u origin main
 ```
 
